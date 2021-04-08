@@ -1,5 +1,5 @@
 - [Why do we need it?](#why-do-we-need-it-)
-
+![](https://github.com/MichaelMuell/flexible_data_warehouse/blob/main/images/Untitled%20picture.png)
 
 
 # Why do we need it? 

@@ -1,3 +1,7 @@
+- [Why do we need it?](#why-do-we-need-it-)
+
+
+
 # Why do we need it? 
 
 [Article published in Towards Data Science](https://towardsdatascience.com/how-to-really-improve-your-business-processes-with-dashboards-737941090228)

@@ -1,6 +1,6 @@
 Welcome to the flexible_data_warehouse wiki!
 
-'''sql
+```sql
 ALTER procedure [o2c].[p_cln_clean_columns] @schema varchar(max) as
 
 declare @table table
@@ -35,4 +35,4 @@ exec(@sql)
 
 set @id = @id +1
 end
-'''
+```
